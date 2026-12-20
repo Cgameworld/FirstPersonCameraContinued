@@ -48,7 +48,7 @@ const FollowedVehicleInfoPanel: React.FC<FollowedVehicleInfoPanelProps> = ({ tra
 
     let formattedSpeed: string;
 
-    const toMph = (s: number) => Math.round(s * 1.26) + " mph";
+    const toMph = (s: number) => Math.round(s * 1.11847) + " mph";
     const toKmh = (s: number) => Math.round(s * 1.8) + " km/h";
 
     //if mod unit override is off
